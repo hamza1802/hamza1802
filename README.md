@@ -43,3 +43,11 @@ Engineering student at **ESPRIT School of Engineering** (Tunisia) building low-l
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-111111?style=flat-square&logo=cloudflare&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-111111?style=flat-square&logo=redis&logoColor=white)
+
+---
+
+### Contact
+
+- **Email:** [bgh.hamza.2005@gmail.com](mailto:bgh.hamza.2005@gmail.com)
+- **LinkedIn:** [linkedin.com/in/hamza-bgh-10149b2b8](https://www.linkedin.com/in/hamza-bgh-10149b2b8/)
+- **WhatsApp:** [+216 21936627](https://wa.me/21621936627)
