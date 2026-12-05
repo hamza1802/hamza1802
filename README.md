@@ -19,7 +19,7 @@ Engineering student at **ESPRIT School of Engineering** (Tunisia) building low-l
 | Project | Domain | Summary |
 | --- | --- | --- |
 | [**GIRAPH**](https://github.com/hamza1802/giraph) | AI Security | Plan-graph conformance defense for LLM agents — SENTINEL, IndabaX Tunisia 2026 |
-| [**Lakhasli**](https://github.com/hamza1802/lakhasli) | Web / Serverless | Storefront & Cloudflare Workers + D1 order system ([Live Site](https://hamza1802.github.io/lakhasli/)) |
+| [**Lakhasli**](https://hamza1802.github.io/lakhasli/) | Web / Serverless | Storefront & Cloudflare Workers + D1 order system *(Private repo)* |
 | [**Software Raytracer Engine**](https://github.com/hamza1802/software-raytracer-engine) | Graphics / TS | Pure TypeScript Whitted CPU raytracer with Blinn-Phong shading, shadows, reflections & PNG export |
 | [**CHIP-8 VM Emulator**](https://github.com/hamza1802/chip8-vm-emulator-0138) | Emulation / TS | Complete 35-opcode CHIP-8 virtual machine with 64×32 display, disassembler & demo ROMs |
 | [**Tunisian Wealth**](https://github.com/hamza1802/monopoly) | Full-Stack | Real-time multiplayer Tunisian Monopoly (`React`, `Konva.js`, `Socket.IO`, `PostgreSQL`, `Redis`) |
